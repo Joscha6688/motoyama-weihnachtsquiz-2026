@@ -1,0 +1,11 @@
+name = "motoyama-weihnachtsquiz-2026"
+main = "src/index.js"
+compatibility_date = "2026-12-17"
+
+[[durable_objects.bindings]]
+name = "QUIZ_ROOM"
+class_name = "QuizRoom"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["QuizRoom"]

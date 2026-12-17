@@ -1,0 +1,92 @@
+[
+  [
+    "Wie viele Motorräder haben wir 2026 verkauft?",
+    "488",
+    "number"
+  ],
+  [
+    "Wie viele Kunden hatten wir 2026 allein in der Werkstatt mit Serviceaufträgen?",
+    "3102",
+    "number"
+  ],
+  [
+    "Wie viele Arbeitsstunden haben wir 2026 bei Werkstattaufträgen verrechnet?",
+    "4917.43",
+    "number"
+  ],
+  [
+    "Welches Motorradmodell war 2026 bei uns am häufigsten vertreten – sowohl in der Werkstatt als auch bei den Neufahrzeugen?",
+    "Yamaha MT-125",
+    "text"
+  ],
+  [
+    "Wie viele Yamaha MT-125 waren 2026 bei uns in der Werkstatt?",
+    "104",
+    "number"
+  ],
+  [
+    "Welches Zubehör haben wir 2026 bei Neufahrzeugen am häufigsten verwendet?",
+    "Kennzeichenhalter",
+    "text"
+  ],
+  [
+    "Welches Zubehör bzw. Ersatzteil haben wir 2026 bei Servicearbeiten in der Werkstatt am häufigsten verwendet?",
+    "Kupfer-Dichtring 14 × 2,0 × 20",
+    "text"
+  ],
+  [
+    "Mit welchem Motorradmodell haben wir 2026 beim Verkauf den höchsten Ertrag erzielt?",
+    "KTM 1390 Super Duke RR",
+    "text"
+  ],
+  [
+    "Wenn man alle Kilometer zusammenzählt: Wie viele Kilometer ist Joscha 2026 bei allen offiziellen Läufen insgesamt gelaufen?",
+    "155",
+    "number"
+  ],
+  [
+    "Wie viele Artikel sind aktuell in unserem CSB angelegt? Dabei zählen auch Artikel ohne Bestand und Artikel aller Lieferanten.",
+    "67623",
+    "number"
+  ],
+  [
+    "Wie viele Neu- und Gebrauchtfahrzeuge wurden in der gesamten Geschichte von MotoYama verkauft?",
+    "11044",
+    "number"
+  ],
+  [
+    "Welches Rentier hat wegen seiner leuchtend roten Nase vermutlich den besten Orientierungssinn im ganzen Weihnachtsgeschäft?",
+    "Rudolph",
+    "text"
+  ],
+  [
+    "Aus welchem Land stammt der Brauch des geschmückten Weihnachtsbaums, wie wir ihn heute kennen?",
+    "Deutschland",
+    "text"
+  ],
+  [
+    "Wie viele Rentiere ziehen den Schlitten des Weihnachtsmanns, wenn Rudolph mit seiner roten Nase auch dabei ist?",
+    "9",
+    "number"
+  ],
+  [
+    "Was wäre laut einer alten Weihnachtsweisheit besonders gefährlich, wenn man es direkt unter dem Weihnachtsbaum verschüttet: Milch, Glühwein oder Lametta?",
+    "Lametta",
+    "text"
+  ],
+  [
+    "Was fehlt auf diesem Bild? (Showroom)",
+    "Kawasaki-Händler-Tagungs-Emblem auf dem Schreibtisch",
+    "image"
+  ],
+  [
+    "Was fehlt auf diesem Bild? (Werkstatt)",
+    "Mitarbeiter im linken hinteren Hintergrund an der Hebebühne",
+    "image"
+  ],
+  [
+    "Was fehlt auf diesem Bild? (Weihnachtsbild)",
+    "Zipfelmützen",
+    "image"
+  ]
+]
